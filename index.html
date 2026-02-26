@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กำลังเข้าสู่ห้องสนทนา อสม...</title>
+    
+    <meta http-equiv="refresh" content="2; url=https://script.google.com/macros/s/AKfycbx-3H6dDBqWBzZweEMe8AZXSmSsCSE-23l42mWxFodHWctQyTDilgOc8kiGseBTE9Ak7Q/exec">
+    
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #7494c0; /* สีพื้นหลังเดียวกับแอปแชท */
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        /* ตัวหมุน Loading */
+        .loader {
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-top: 5px solid #00c300; /* สีเขียวแบบปุ่มส่ง */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        a {
+            color: #ffeb3b; /* สีเหลืองให้สังเกตง่าย */
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 5px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="loader"></div>
+    
+    <h3>กำลังพาคุณไปยังห้องสนทนา...</h3>
+    <p style="font-size: 14px;">หากระบบไม่เปลี่ยนหน้าอัตโนมัติ <a href="https://script.google.com/macros/s/AKfycbx-3H6dDBqWBzZweEMe8AZXSmSsCSE-23l42mWxFodHWctQyTDilgOc8kiGseBTE9Ak7Q/exec">คลิกที่นี่</a></p>
+
+    <script>
+        // ใช้ setTimeout หน่วงเวลาครึ่งวินาที (500ms) ให้เห็นหน้าโหลดสวยๆ ก่อนเด้งไปแชท
+        setTimeout(function() {
+            // ใช้ replace() ดีกว่า href เพราะเวลากดย้อนกลับ จะไม่กลับมาติดหน้าโหลดนี้
+            window.location.replace("https://script.google.com/macros/s/AKfycbx-3H6dDBqWBzZweEMe8AZXSmSsCSE-23l42mWxFodHWctQyTDilgOc8kiGseBTE9Ak7Q/exec");
+        }, 500); 
+    </script>
+
+</body>
+</html>
